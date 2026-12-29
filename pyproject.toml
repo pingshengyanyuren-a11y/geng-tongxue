@@ -1,0 +1,83 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "geng-tongxue"
+version = "2.0.0"
+description = "耿同学论文核查与高校全库学术通行证工作流（campus-auth + ScholarBridge acad + 十二维数据取证与红队交叉审核 AI Agent Skill）"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Geng-Tongxue Contributors" }
+]
+keywords = [
+  "academic-integrity",
+  "reproducibility",
+  "paper-audit",
+  "agent-skill",
+  "carsi",
+  "scholar-bridge",
+  "cnki",
+  "openalex",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = [
+  "typer>=0.12.0",
+  "pydantic>=2.7.0",
+  "playwright>=1.45.0",
+  "httpx>=0.27.0",
+  "beautifulsoup4>=4.12.0",
+  "lxml>=5.2.0",
+  "pymupdf>=1.24.0",
+  "pymupdf4llm>=0.0.17",
+  "pillow>=10.0.0",
+  "openpyxl>=3.1.0",
+  "numpy>=1.26.0",
+  "scipy>=1.11.0",
+  "rich>=13.7.0",
+  "mcp>=1.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+  "pytest-asyncio>=0.23.0",
+  "ruff>=0.6.0",
+]
+
+[project.scripts]
+campus-auth = "campus_auth.cli:main"
+acad = "scholar_bridge.cli:main"
+acad-mcp = "scholar_bridge.mcp_server:main"
+geng-audit = "geng_tongxue.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/pingshengyanyuren-a11y/geng-tongxue"
+Repository = "https://github.com/pingshengyanyuren-a11y/geng-tongxue"
+Issues = "https://github.com/pingshengyanyuren-a11y/geng-tongxue/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/campus_auth", "src/scholar_bridge", "src/geng_tongxue"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501", "W291"]

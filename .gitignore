@@ -1,0 +1,49 @@
+# Python 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 构建与虚拟环境
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.uv/
+uv.lock
+
+# 测试与 Lint 缓存
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# 严禁提交任何个人浏览器会话、Cookie、通行证与已下载论文
+browser_profile/
+campus_passports/
+passport.json
+*.cookie
+*.cookies
+cookies.txt
+.campus_profile
+.scholar-bridge/
+audit_workspace/
+literature/
+obsidian_notes/
+verify_renders/
+*.pdf
+*.xlsx
+*.csv
+batch_forensic_screen_report.json
+open_repos_check.json
+bibliography_filtered.md
+all_tables_dump.txt
+HANDOFF_STATE.md
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+.env
+.env.*
