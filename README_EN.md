@@ -1,9 +1,10 @@
 <div align="center">
 
-# Geng-Tongxue (`geng-tongxue`)
+# Geng-Tongxue (`geng-tongxue` / 耿同学 Skill)
 
-**University Campus-Auth SSO Session Bridge (800+ CARSI Universities) + Multi-Source Academic CLI/MCP + 12-Dimension Paper Reproducibility Audit Agent Skill**
+**Academic Paper Reproducibility, Mathematical Consistency & Data Integrity Audit CLI + AI Agent Skill (`SKILL.md`) | 800+ University CARSI SSO Bridge & Multi-Source Scholarly CLI/MCP**
 
+[![CI](https://github.com/pingshengyanyuren-a11y/geng-tongxue/actions/workflows/ci.yml/badge.svg)](https://github.com/pingshengyanyuren-a11y/geng-tongxue/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776AB.svg)](https://www.python.org/)
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md-10b981.svg)](./SKILL.md)

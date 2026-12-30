@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "geng-tongxue"
 version = "2.0.0"
-description = "耿同学论文核查与高校全库学术通行证工作流（campus-auth + ScholarBridge acad + 十二维数据取证与红队交叉审核 AI Agent Skill）"
+description = "耿同学 Skill (geng-tongxue) — 学术论文核查与高校全库可复现性 AI Agent Skill & CLI/MCP (Academic Paper Reproducibility & Data Integrity Audit)"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"

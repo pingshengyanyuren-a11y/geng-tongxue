@@ -1,9 +1,12 @@
 <div align="center">
 
-# 耿同学 Paper Audit Skill (`geng-tongxue`)
+# 耿同学 Skill (`geng-tongxue`) — 学术论文核查与高校全库可复现性工作流
 
-**全国 800+ 高校全库学术通行证（一次登录复用多站 Cookie） + 中外学术检索 CLI/MCP + 十二维论文可复现性核查与独立红队反证 AI Agent Skill**
+**全国 800+ 高校全库学术通行证（一次登录复用多站 Cookie） + 中外学术检索 CLI/MCP + 十二维论文数据取证与独立红队交叉审核 AI Agent Skill**
 
+*Geng-Tongxue (`geng-tongxue`): Open-Source Academic Paper Reproducibility, Mathematical Self-Consistency & Data Integrity Audit CLI + AI Agent Skill (`SKILL.md`) with 800+ University CARSI SSO Bridge (`CNKI` / `Wanfang` / `Nature` / `Elsevier` / `Springer` / `Wiley` / `IEEE` / `OpenAlex`).*
+
+[![CI](https://github.com/pingshengyanyuren-a11y/geng-tongxue/actions/workflows/ci.yml/badge.svg)](https://github.com/pingshengyanyuren-a11y/geng-tongxue/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776AB.svg)](https://www.python.org/)
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-SKILL.md-10b981.svg)](./SKILL.md)
@@ -13,6 +16,14 @@
 简体中文 | [English](./README_EN.md)
 
 </div>
+
+---
+
+## 适用场景 / Use Cases
+
+- **论文核查与投稿前自查（Paper Audit & Pre-Submission Self-Check）**：一键扫描 PDF 表格数学硬约束（`RMSE/MAE/MSE/R²/F1/IoU`）、原始 Excel 补充数据（Source Data `.xlsx`）残留公式与平移列、内嵌图表跨篇查重，避免低级算术/排版硬伤。
+- **高校全库中外文献一键检索与抓取（Campus SSO Literature Bridge）**：支持全国 800+ CARSI 联盟高校一次登录，复用本地 Chrome 会话 Cookie 静默访问中国知网（CNKI）、万方、Nature、Elsevier ScienceDirect、SpringerLink、Wiley、IEEE Xplore 等中外数据库，支持 `acad-mcp` 直接接入大模型。
+- **AI Agent 科研工作流（Claude Code / Codex / Cursor / Antigravity Skill）**：开箱即用的“耿同学”十二维核查 SOP + 八大高频误报排雷库 + 满幅闭区间容差离线验证脚本规范。
 
 ---
 
