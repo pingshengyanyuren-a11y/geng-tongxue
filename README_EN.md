@@ -1,8 +1,8 @@
 <div align="center">
 
-# Geng-Tongxue (`geng-tongxue` / 耿同学 Skill)
+# Geng-Tongxue (`geng-tongxue` / `/geng-tongxue` / 耿同学skill)
 
-**Academic Paper Reproducibility, Mathematical Consistency & Data Integrity Audit CLI + AI Agent Skill (`SKILL.md`) | 800+ University CARSI SSO Bridge & Multi-Source Scholarly CLI/MCP**
+**Academic Integrity, Paper Fraud Detection & Reproducibility Audit CLI + AI Agent Skill (`SKILL.md`, inspired by the viral Xiaohongshu "Geng Tongxue" data-audit workflow) | 800+ University CARSI SSO Bridge & Multi-Source Scholarly CLI/MCP**
 
 [![CI](https://github.com/pingshengyanyuren-a11y/geng-tongxue/actions/workflows/ci.yml/badge.svg)](https://github.com/pingshengyanyuren-a11y/geng-tongxue/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
