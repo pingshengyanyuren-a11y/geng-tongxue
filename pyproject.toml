@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "geng-tongxue"
 version = "2.0.0"
-description = "耿同学skill (geng-tongxue / /geng-tongxue) — 学术打假、科研诚信与论文核查 AI Agent Skill + 全国800+高校CARSI全库解锁 CLI/MCP (Academic Paper Integrity & Reproducibility Audit)"
+description = "耿同学skill geng-tongxue — 小红书 耿同学 学术打假 科研诚信 论文核查 AI Agent Skill + 全国800+高校 CARSI 全库解锁 CLI & MCP (Academic Paper Integrity & Reproducibility Audit)"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"

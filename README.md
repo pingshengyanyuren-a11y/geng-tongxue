@@ -1,10 +1,10 @@
 <div align="center">
 
-# 耿同学skill (`geng-tongxue` / `/geng-tongxue`) — 学术打假、科研诚信与高校全库论文核查工作流
+# 耿同学skill geng-tongxue — 小红书 耿同学 学术打假 科研诚信 论文核查与高校全库工作流
 
-**灵感源自小红书等平台热议的“耿同学”论文原始数据核查法｜全国 800+ 高校 CARSI 一次登录多站 Cookie 复用（知网/万方/Nature/Elsevier/Springer/Wiley/IEEE）+ 十二维数据取证 + 独立红队闭区间反证 AI Agent Skill & CLI/MCP**
+**灵感源自小红书热议的 耿同学 论文原始数据核查法｜全国 800+ 高校 CARSI 一次登录多站 Cookie 复用（知网 万方 Nature Elsevier Springer Wiley IEEE）+ 十二维数据取证 + 独立红队闭区间反证 AI Agent Skill & CLI MCP**
 
-*Geng-Tongxue (`geng-tongxue`): Open-Source Academic Integrity, Paper Fraud Screening & Reproducibility Audit CLI + AI Agent Skill (`/geng-tongxue`, `SKILL.md`) with 800+ University CARSI SSO Bridge (`CNKI` / `Wanfang` / `Nature` / `Elsevier` / `Springer` / `Wiley` / `IEEE` / `OpenAlex`).*
+*Geng-Tongxue (geng-tongxue): Open-Source Academic Integrity, Paper Fraud Screening & Reproducibility Audit CLI & MCP + AI Agent Skill (`SKILL.md`) with 800+ University CARSI SSO Bridge (CNKI, Wanfang, Nature, Elsevier, Springer, Wiley, IEEE, OpenAlex).*
 
 [![CI](https://github.com/pingshengyanyuren-a11y/geng-tongxue/actions/workflows/ci.yml/badge.svg)](https://github.com/pingshengyanyuren-a11y/geng-tongxue/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
@@ -19,11 +19,11 @@
 
 ---
 
-## 适用场景 / Use Cases
+## 适用场景 & Use Cases
 
-- **论文打假验证与投稿前科研诚信自查（Paper Integrity Audit & Pre-Submission Self-Check）**：复刻小红书热议的“耿同学”原始 Excel 拆公式与跨表复算思路，升级为全学科十二维自动化排雷——一键扫描 PDF 表格数学硬约束（`RMSE/MAE/MSE/R²/F1/IoU`）、原始 Excel 补充数据（Source Data `.xlsx`）残留公式与恒定平移列、内嵌图表跨篇查重，既适合科研人员投稿前自检，也适合审稿人与可复现性核验。
+- **论文打假验证与投稿前科研诚信自查（Paper Integrity Audit & Pre-Submission Self-Check）**：复刻小红书热议的 耿同学 原始 Excel 拆公式与跨表复算思路，升级为全学科十二维自动化排雷——一键扫描 PDF 表格数学硬约束（`RMSE`、`MAE`、`MSE`、`R²`、`F1`、`IoU`）、原始 Excel 补充数据（Source Data `.xlsx`）残留公式与恒定平移列、内嵌图表跨篇查重，既适合科研人员投稿前自检，也适合审稿人与可复现性核验。
 - **高校全库中外文献一键检索与抓取（Campus SSO Literature Bridge）**：支持全国 800+ CARSI 联盟高校一次登录，复用本地 Chrome 会话 Cookie 静默访问中国知网（CNKI）、万方、Nature、Elsevier ScienceDirect、SpringerLink、Wiley、IEEE Xplore 等中外数据库，支持 `acad-mcp` 直接接入大模型。
-- **AI Agent 斜杠命令一键触发（`/geng-tongxue` Skill）**：兼容 Claude Code / Codex / Cursor / Antigravity，安装后直接输入 `/geng-tongxue` 即可启动完整的十二维核查 SOP + 八大高频误报排雷库 + 满幅闭区间容差离线验证脚本规范。
+- **AI Agent 科研工作流（Claude Code、Codex、Cursor、Antigravity Skill）**：开箱即用的 耿同学 十二维核查 SOP + 八大高频误报排雷库 + 满幅闭区间容差离线验证脚本规范。
 
 ---
 
@@ -157,9 +157,9 @@ cp -r geng-tongxue ~/.agents/skills/geng-tongxue
 cp -r geng-tongxue/skills/scholar-bridge ~/.agents/skills/scholar-bridge
 ```
 
-安装后在支持斜杠命令（Slash Command）的 Agent 中直接输入 `/geng-tongxue`，或在对话中调用：
+安装后直接在对话中调用即可：
 ```text
-/geng-tongxue 核查 ./audit_workspace/my_paper.pdf 和补充数据 source_data.xlsx，输出带闭区间容差校验的离线断言脚本和核查报告
+用 geng-tongxue 技能核查 ./audit_workspace/my_paper.pdf 和补充数据 source_data.xlsx，输出带闭区间容差校验的离线断言脚本和核查报告
 ```
 
 ---
